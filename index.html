@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine's Day ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        overflow-x: hidden;
+        color: white;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 40px;
+        font-size: 45px;
+    }
+
+    .container {
+        padding: 30px;
+    }
+
+    .letter {
+        background: rgba(255,255,255,0.15);
+        padding: 30px;
+        border-radius: 20px;
+        max-width: 700px;
+        margin: auto;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        font-size: 18px;
+        line-height: 1.7;
+    }
+
+    .gallery {
+        margin-top: 40px;
+    }
+
+    .gallery img {
+        width: 250px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 20px;
+        margin: 10px;
+        transition: 0.5s;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    }
+
+    .gallery img:hover {
+        transform: scale(1.1);
+    }
+
+    button {
+        margin-top: 30px;
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 30px;
+        background: white;
+        color: #ff4b6e;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ff4b6e;
+        color: white;
+    }
+
+    #hiddenMessage {
+        margin-top: 20px;
+        font-size: 22px;
+        display: none;
+        font-weight: bold;
+    }
+
+    /* Floating hearts */
+    .heart {
+        position: fixed;
+        bottom: -10px;
+        font-size: 20px;
+        animation: floatUp 6s linear infinite;
+        opacity: 0.7;
+    }
+
+    @keyframes floatUp {
+        0% { transform: translateY(0); }
+        100% { transform: translateY(-100vh); }
+    }
+
+</style>
+</head>
+
+<body>
+
+<h1>Happy Valentine's Day, My Love ❤️</h1>
+
+<div class="container">
+
+<div class="letter">
+    <p>
+        Hi  Love,
+        <br><br>
+        Happy Valentine’s Day ❤️
+        <br><br>
+        Sobrang thankful ako kasi dumating ka sa buhay ko.
+        Simula nung nakilala kita, parang naging mas makulay lahat.
+        Yung simpleng araw, nagiging special basta kasama kita.
+        <br><br>
+        Salamat sa pag-intindi mo sa akin, sa pagtawa mo sa mga jokes ko,
+        at sa pagiging andiyan mo kahit minsan makulit o pasaway ako.
+        Ikaw yung pahinga ko, ikaw yung comfort ko.
+        <br><br>
+        Ang dami na nating memories na hinding-hindi ko makakalimutan.
+        At excited pa ako sa mas marami pang darating.
+        Gusto ko ikaw pa rin yung kasama ko sa mga susunod na chapters ng buhay ko.
+        <br><br>
+        Hindi man ako perfect, pero pipiliin pa rin kita araw-araw.
+        Ikaw at ikaw pa rin.
+        Samahan mo sana ako hanggang sa matupad ko yung mga pangarap ko para sayo.
+        <br><br>
+        I love you sobra.
+        <br><br>
+        Happy Hearts Day, my love 💖
+    </p>
+</div>
+
+<div class="gallery">
+    <!-- Replace with your real pictures -->
+    <img src="lorraine.jpeg">
+    <img src="angela.jpeg">
+    <img src="reyes.jpeg">
+    <img src="castro.jpeg">
+</div>
+
+<button onclick="showSurprise()">Click to see the hidden message </button>
+
+<div id="hiddenMessage">
+    Pasensya na mahal, ito lang kinaya. Sana magustuhan mo. I love you! 
+</div>
+
+</div>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="Rex Orange County - Happiness (Official Audio).mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="playMusic()">Play Our Song 🎵</button>
+
+<script>
+function playMusic() {
+    document.getElementById("bgMusic").play();
+}
+</script>
+
+
+
+<script>
+function showSurprise() {
+    document.getElementById("hiddenMessage").style.display = "block";
+}
+
+// Generate floating hearts
+setInterval(function() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+
+}, 500);
+</script>
+
+</body>
+</html>
